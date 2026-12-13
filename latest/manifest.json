@@ -1,19 +1,23 @@
 {
-  "version": 1345,
-  "semver": "0.2.2",
-  "url": "https://github.com/NRTNPL/client/releases/download/v0.2.2/",
+  "version": 1346,
+  "semver": "0.2.3",
+  "url": "https://github.com/NRTNPL/client/releases/download/v0.2.3/",
   "archive": {
     "file": "data.zip",
-    "checksum": "0af62773"
+    "size": 58852482,
+    "sha256": "765ac2a512883a47b682f614da2e7dc256130b1560ea6230674b6f3ad50b4564",
+    "checksum": "f5ba4c4d"
   },
   "binary": {
     "file": "NRTN.exe",
-    "checksum": "3578b516"
+    "size": 14683136,
+    "sha256": "5b5643b6a863f5c801dfeb3928f2a450268c0f9658de10d7418141d64240fbeb",
+    "checksum": "f8b0ac52"
   },
   "extras": [
-    { "file": "d3dcompiler_47.dll", "checksum": "58b0c8ba" },
-    { "file": "libEGL.dll", "checksum": "9fe69a36" },
-    { "file": "libGLESv2.dll", "checksum": "43406f40" }
+    { "file": "d3dcompiler_47.dll", "checksum": "58b0c8ba", "size": 3696072, "sha256": "7d0d1290382ea0e44a3178446a0c202696237e27dbb5f8f0827691092b8f2228" },
+    { "file": "libEGL.dll", "checksum": "9fe69a36", "size": 112128, "sha256": "c5a1a7b95b94eab58340a131e47f0f05f820761d02da63e31b73f76fc696588f" },
+    { "file": "libGLESv2.dll", "checksum": "43406f40", "size": 6284800, "sha256": "7a75735bbcb6df9ee2ab17a79e125bee28939e76eb1d3f7586201b63a90d1c86" }
   ],
   "files": {},
   "breaking": true
