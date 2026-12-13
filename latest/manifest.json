@@ -1,14 +1,14 @@
 {
-  "version": 1344,
-  "semver": "0.2.1",
-  "url": "https://github.com/NRTNPL/client/releases/download/v0.2.1/",
+  "version": 1345,
+  "semver": "0.2.2",
+  "url": "https://github.com/NRTNPL/client/releases/download/v0.2.2/",
   "archive": {
     "file": "data.zip",
-    "checksum": "1d93cac4"
+    "checksum": "0af62773"
   },
   "binary": {
     "file": "NRTN.exe",
-    "checksum": "9eac1c49"
+    "checksum": "3578b516"
   },
   "extras": [
     { "file": "d3dcompiler_47.dll", "checksum": "58b0c8ba" },
