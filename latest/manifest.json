@@ -1,12 +1,12 @@
 {
-  "version": 1351,
-  "semver": "0.2.8",
-  "url": "https://github.com/NRTNPL/client/releases/download/v0.2.8/",
+  "version": 1352,
+  "semver": "0.3.0",
+  "url": "https://github.com/NRTNPL/client/releases/download/v0.3.0/",
   "archive": {
     "file": "data.zip",
-    "size": 58938141,
-    "sha256": "620189860d90084aafb68c79960b956e1293bd07c5f2a13da234c5ddbaa82cee",
-    "checksum": "54aa2b7d"
+    "size": 58975272,
+    "sha256": "562626b5972df7cb622475f3ee027beb120b47698c9b72c746b81bc1cc32d552",
+    "checksum": "6752c7c4"
   },
   "binary": {
     "file": "NRTN.exe",
