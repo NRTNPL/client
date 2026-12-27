@@ -1,18 +1,18 @@
 {
-  "version": 1375,
-  "semver": "0.3.23",
-  "url": "https://github.com/NRTNPL/client/releases/download/v0.3.23/",
+  "version": 1376,
+  "semver": "0.3.24",
+  "url": "https://github.com/NRTNPL/client/releases/download/v0.3.24/",
   "archive": {
     "file": "data.zip",
-    "size": 74504439,
-    "sha256": "f6b0954d4ad48120c7c833fca0061d1dd3fb5052486ce06e63991cd50af05b36",
-    "checksum": "0060f62d"
+    "size": 74504504,
+    "sha256": "7f1b9203b7124d3c171da7e66175070c2a857b1af1ad783daf152127ca3d7752",
+    "checksum": "d75374d2"
   },
   "binary": {
     "file": "NRTN.exe",
-    "size": 14757888,
-    "sha256": "de6d48f6f2a1b2445a6bd3c6b6ee8b0d9e9be8a265cb9f7b4fb535554fc1a503",
-    "checksum": "8b76ea62"
+    "size": 14769152,
+    "sha256": "cbf5f27e7a23ae0ae8ba0e1cafa31d5e2ccd09fa6dd084dc6f53a542beb781e9",
+    "checksum": "30e1367e"
   },
   "extras": [
     { "file": "d3dcompiler_47.dll", "checksum": "58b0c8ba", "size": 3696072, "sha256": "7d0d1290382ea0e44a3178446a0c202696237e27dbb5f8f0827691092b8f2228" },
